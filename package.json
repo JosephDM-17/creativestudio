@@ -1,0 +1,22 @@
+{
+  "name": "creative-studio-website",
+  "version": "1.0.0",
+  "description": "A modern, animated website inspired by NK Studio's design",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "website",
+    "animation",
+    "creative",
+    "studio",
+    "responsive",
+    "modern"
+  ],
+  "author": "Creative Studio",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}

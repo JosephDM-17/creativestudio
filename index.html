@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NK Studio - Creativity Powerhouse</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+</head>
+<body>
+    <!-- Audio Context -->
+    <div class="audio-controls">
+        <button id="audioToggle" class="audio-toggle">
+            <i class="fas fa-volume-up"></i>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">NK</span>
+                <span class="logo-dot">.</span>
+                <span class="logo-studio">STUDIO</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#studio" class="nav-link">Studio</a>
+                <a href="#work" class="nav-link">Work</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#news" class="nav-link">News</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <div class="language-switcher">
+                    <span class="lang-active">ENG</span>
+                    <span class="lang-option">ESP</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-particles">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-tagline">It all starts with a spark</div>
+                <h1 class="hero-title">
+                    <span class="title-main">CREATIVITY</span>
+                    <span class="title-sub">POWERHOUSE</span>
+                </h1>
+                <div class="hero-description">
+                    <h2>We empower brands to inspire people</h2>
+                    <p>We create experiences that ignite passion by reimagining what's possible</p>
+                    <p class="hero-location">From the end of the world 🇦🇷 to our galaxy far far away…</p>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">200+</span>
+                        <span class="stat-label">universes created *or maybe more</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">12</span>
+                        <span class="stat-label">weeks average time to turn ideas into realities.</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">97%</span>
+                        <span class="stat-label">clients trust us for their next project.</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">continents (until we discover more)</span>
+                    </div>
+                </div>
+                <button class="cta-button">
+                    <span>DISCOVER OUR STUDIO</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-progress"></div>
+            <span class="scroll-text">0% Scroll to discover</span>
+        </div>
+        <div class="cursor-trail"></div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">For crafting bold digital realities, creativity knows no limits.</h2>
+                <p class="section-subtitle">Every project is an opportunity to explore, innovate, and create meaningful connections.</p>
+            </div>
+            
+            <div class="work-grid">
+                <div class="work-item featured" data-project="endless">
+                    <div class="work-image">
+                        <div class="work-category">Digital</div>
+                        <div class="work-title">Endless Frontier NYU</div>
+                        <div class="work-description">Standout works</div>
+                        <div class="work-stats">$2.3B+ raised by EFL startups</div>
+                        <button class="work-button">Explore Endless Frontier NYU</button>
+                        <div class="work-overlay">
+                            <div class="work-preview"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-item" data-project="veritran">
+                    <div class="work-image">
+                        <div class="work-category">Branding Digital Labs Boost</div>
+                        <div class="work-title">Veritran</div>
+                        <div class="work-description">Standout works</div>
+                        <div class="work-stats">1,416 tasks completed in Asana</div>
+                        <button class="work-button">Explore Veritran</button>
+                        <div class="work-overlay">
+                            <div class="work-preview"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-item" data-project="ikea">
+                    <div class="work-image">
+                        <div class="work-category">Digital</div>
+                        <div class="work-title">IKEA</div>
+                        <div class="work-description">Standout works</div>
+                        <div class="work-stats">5 international awards</div>
+                        <button class="work-button">Explore IKEA</button>
+                        <div class="work-overlay">
+                            <div class="work-preview"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="awards-section">
+        <div class="container">
+            <div class="awards-content">
+                <h2 class="awards-title">Great ideas make happy clients - and win awards too</h2>
+                <div class="awards-grid">
+                    <div class="award-item">
+                        <div class="award-number">13</div>
+                        <div class="award-label">SOTD x 13</div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-number">7</div>
+                        <div class="award-label">Developer Awards x 7</div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-number">60</div>
+                        <div class="award-label">Honorable Mention x 60</div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-number">7</div>
+                        <div class="award-label">Studio of the Year (nomination) x 7</div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-number">6</div>
+                        <div class="award-label">FOTD x 6</div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-number">2</div>
+                        <div class="award-label">2 x Honoree</div>
+                    </div>
+                    <div class="award-item">
+                        <div class="award-number">3</div>
+                        <div class="award-label">3 x Nominee</div>
+                    </div>
+                </div>
+                <p class="awards-subtitle">Awards aren't everything—but hey, we love when the talent, creativity, and collaboration behind each project get recognized.</p>
+                <button class="awards-button">Check out the trophy shelf</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="services-content">
+                <div class="service-item">
+                    <div class="service-number">01</div>
+                    <div class="service-content">
+                        <h3>create the identity / Branding</h3>
+                        <p>In a constantly changing digital world, we help brands discover their essence. We shape identities that grow, adapt, and stand out—creating experiences that connect and tell a bigger story.</p>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-number">02</div>
+                    <div class="service-content">
+                        <h3>build the experience / Digital</h3>
+                        <p>We create websites, apps, custom platforms and e-commerce that allow companies to have a global impact and share meaningful connections with their audience.</p>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-number">03</div>
+                    <div class="service-content">
+                        <h3>tell the story / Labs</h3>
+                        <p>We craft tomorrow's experiences, designed to connect, provoke emotions, and deliver exceptional results that transcend ordinary interactions.</p>
+                    </div>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-number">04</div>
+                    <div class="service-content">
+                        <h3>sustain and evolve / Boost</h3>
+                        <p>We elevate brands to stay relevant, unique, and always one step ahead. We support their evolution by enhancing who they are and projecting what they can become.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <h2 class="values-title">5 things to remember</h2>
+            <div class="values-grid">
+                <div class="value-item">
+                    <h3>Balance</h3>
+                    <p>We love what we do, and we know that great work comes from a team that feels <strong>inspired, valued, and supported.</strong></p>
+                </div>
+                <div class="value-item">
+                    <h3>Collaboration</h3>
+                    <p><strong>Different perspectives</strong> make us stronger. We thrive on diversity of thought, working together to push ideas further.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Recognitions</h3>
+                    <p>We're not ones to brag (okay, maybe just a little), but we're proud to be the most awarded <strong>Latin American studio on Awwwards.</strong></p>
+                </div>
+                <div class="value-item">
+                    <h3>Impact</h3>
+                    <p>Everything we do is about <strong>making a difference</strong> — whether for our team, our clients, or the people who experience our work.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Excellence</h3>
+                    <p>Good isn't good enough. We <strong>challenge ourselves</strong> to raise the bar in every project, every detail, every time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">The future is waiting — <strong>let's create it</strong></h2>
+                <button class="cta-button-large">
+                    <span>Let's Talk</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-logo">
+                        <span class="logo-text">NK</span>
+                        <span class="logo-dot">.</span>
+                        <span class="logo-studio">STUDIO</span>
+                    </div>
+                    <div class="footer-tagline">Creativity Powerhouse</div>
+                    <div class="footer-description">We empower brands to inspire people</div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h3>About</h3>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#studio">Studio</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Services</h3>
+                        <ul>
+                            <li><a href="#services">Overview</a></li>
+                            <li><a href="#services">Branding</a></li>
+                            <li><a href="#services">Digital</a></li>
+                            <li><a href="#services">Labs</a></li>
+                            <li><a href="#services">Boost</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Explore</h3>
+                        <ul>
+                            <li><a href="#work">Work</a></li>
+                            <li><a href="#news">News</a></li>
+                            <li><a href="#awards">Awards</a></li>
+                            <li><a href="#archive">Archive</a></li>
+                            <li><a href="#quality">Quality</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h3>Let's Connect</h3>
+                        <ul>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-contact">
+                    <p>New Business? <a href="mailto:hi@nk.studio">hi@nk.studio</a></p>
+                </div>
+                <div class="footer-newsletter">
+                    <p>Subscribe to /NK.NEWS</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2006 - 2025 ALL RIGHT RESERVED</p>
+                    <div class="footer-legal">
+                        <a href="#privacy">Privacy</a>
+                        <a href="#legals">Legals</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
